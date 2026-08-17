@@ -1,0 +1,10 @@
+# 科研产物（vault 默认落在本项目时生成，通常不入库；如需版本化可删除下面这行）
+/research/
+
+# Python 图表脚本运行产物
+__pycache__/
+*.pyc
+
+# 系统文件
+.DS_Store
+Thumbs.db

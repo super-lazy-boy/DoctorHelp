@@ -1,0 +1,10 @@
+{
+  "vaultPath": ".",
+  "researchFolder": "research",
+  "language": "zh-CN",
+  "charts": {
+    "format": ["png", "svg"],
+    "dpi": 300,
+    "font": "SimHei"
+  }
+}

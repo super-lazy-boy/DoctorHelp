@@ -1,0 +1,24 @@
+{
+  "name": "doctorhelp",
+  "displayName": "DoctorHelp",
+  "description": "DoctorHelp 科研助手：论文收集（paper-collect）、实验记录（experiment-log）、科研记忆管理（memory-manage）三合一 skill 插件",
+  "version": "0.1.0",
+  "author": {
+    "name": "super-lazy-boy"
+  },
+  "repository": "https://github.com/super-lazy-boy/DoctorHelp",
+  "homepage": "https://github.com/super-lazy-boy/DoctorHelp",
+  "license": "MIT",
+  "keywords": [
+    "research",
+    "paper",
+    "literature",
+    "experiment",
+    "memory",
+    "academic",
+    "科研",
+    "论文",
+    "文献",
+    "实验"
+  ]
+}
