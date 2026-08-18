@@ -9,7 +9,7 @@ description: Use when 用户需要管理科研项目记忆——新建或选择�
 
 ## 工作流
 
-1. **读配置** — 读 `config/settings.json`，确认 vault 路径与 `researchFolder`。
+1. **读配置** — 读 `~/.doctorhelp/settings.json`，确认 vault 路径（`vaultPath`）与 `researchFolder`；若不存在或未配置，引导用户运行 `/doctorhelp:setup`。
 2. **选择或新建项目** — 扫描 `research/` 下的项目目录，列出已有项目让用户选择；没有或用户要新建时，让用户输入项目英文名（slug），创建 `research/<项目slug>/` 与 `project-memory.md`。
 3. **读取现状** — 读该项目的 `project-memory.md`。
 4. **整理（重写而非堆积）** — 按 `references/memory-template.md` 的结构，把「当前进度」等部分**整体重写**成最新一致状态，而不是在旧内容上追加。

@@ -15,7 +15,7 @@ description: Use when 用户需要汇总实验数据、生成学术风格图表�
 
 ## 工作流
 
-1. 读 `config/settings.json` 确认 vault 路径、科研目录、目标项目。
+1. 读 `~/.doctorhelp/settings.json` 确认 vault 路径（`vaultPath`）、科研目录（`researchFolder`）、目标项目；若不存在或未配置，引导用户运行 `/doctorhelp:setup`。
 2. 询问用户执行 A / B / C 中的哪一个（可多选），并收集对应输入：
    - A：原始数据文件 / 粘贴的数据；
    - B：要画图的数据（可从 A 的表格来）；

@@ -6,7 +6,7 @@
 
 - `skills/<name>/SKILL.md` — 每个 skill 的入口（frontmatter 含 `name` / `description`）。
 - `skills/<name>/references/` — 该 skill 的模板与参考文档（渐进式披露，只深一层）。
-- `config/settings.json` — vault 路径等运行期配置。
+- `~/.doctorhelp/settings.json` — 用户级运行期配置（vault 路径等）；仓库内 `config/settings.example.json` 仅为模板。
 - `.claude-plugin/` — 插件清单（plugin.json + marketplace.json）。
 
 ## 写作约定

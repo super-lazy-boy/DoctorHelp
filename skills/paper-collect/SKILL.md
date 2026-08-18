@@ -15,7 +15,7 @@ description: Use when 用户需要检索或收集学术论文、做文献调研�
 
 ## 工作流
 
-1. **读配置** — 读 `config/settings.json`，确定 vault 路径（`vaultPath`）与科研目录（`researchFolder`）；确认（或询问）目标科研项目目录。
+1. **读配置** — 读 `~/.doctorhelp/settings.json` 拿 vault 路径（`vaultPath`）与科研目录（`researchFolder`）；若不存在或 `vaultPath` 未配置（仍为 `.`），引导用户运行 `/doctorhelp:setup` 完成配置；随后确认（或询问）目标科研项目目录。
 2. **检索** — 按 `references/search-apis.md` 的策略：先用公开 API 结构化精确检索，再用内置 WebSearch/WebFetch 补漏、找 GitHub 仓库与全文。
 3. **生成检索报告** — 按 `references/templates.md` 的「检索报告」模板，写出目录表 + 关联分析 + 论文间关系 + 每篇一句话论点。
 4. **生成单篇笔记** — 按模板为每篇论文各写一份独立笔记，落到 `文献/笔记/` 下。

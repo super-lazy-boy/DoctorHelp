@@ -1,5 +1,6 @@
 {
   "vaultPath": ".",
+  "vaultType": "obsidian",
   "researchFolder": "research",
   "language": "zh-CN",
   "charts": {

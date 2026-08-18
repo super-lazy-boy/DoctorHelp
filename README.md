@@ -19,38 +19,52 @@ Claude Code 科研流程 skill 插件：论文收集、实验记录、科研记�
 
 安装后按提示执行 `/reload-plugins` 激活。
 
+## 首次使用
+
+先跑一次配置，自动探测你的 Obsidian vault 并写入配置：
+
+```
+/doctorhelp:setup
+```
+
 ## 使用
 
 安装后 skill 带命名空间，斜杠调用：
 
+- `/doctorhelp:setup` — 配置 vault（首次必做）
 - `/doctorhelp:paper-collect` — 收集论文
 - `/doctorhelp:experiment-log` — 实验记录
 - `/doctorhelp:memory-manage` — 科研记忆管理
 
 ## 配置
 
-编辑 `config/settings.json`：
+`/doctorhelp:setup` 引导选择输出目录——**既可选 Obsidian 库（自动探测 `obsidian.json`），也可选任意自定义文件夹**，写入 `~/.doctorhelp/settings.json`。也可手动编辑该文件：
 
 ```json
 {
-  "vaultPath": ".",
+  "vaultPath": "E:/你的输出目录",
+  "vaultType": "obsidian",
   "researchFolder": "research",
   "language": "zh-CN",
   "charts": { "format": ["png", "svg"], "dpi": 300, "font": "SimHei" }
 }
 ```
 
-- `vaultPath`：Obsidian 库根路径，默认当前项目（`.`）；改成你的 vault 绝对路径即可。
-- `researchFolder`：vault 内科研产物的顶层目录名。
+- `vaultPath`：科研产物输出目录（Obsidian 库或任意文件夹，建议正斜杠）。
+- `vaultType`：`obsidian`（Obsidian 库）或 `custom`（自定义文件夹）。
+- `researchFolder`：输出目录内科研产物的顶层目录名。
 - `charts`：图表输出格式、DPI、中文字体。
+
+仓库内的 `config/settings.example.json` 只是模板示例，不会被读取。
 
 ## 目录结构
 
 ```
 skills/
-  paper-collect/        # 论文收集
-  experiment-log/       # 实验记录
-  memory-manage/        # 科研记忆管理
+  setup/               # 首次配置（自动探测 vault）
+  paper-collect/       # 论文收集
+  experiment-log/      # 实验记录
+  memory-manage/       # 科研记忆管理
 ```
 
 每个 skill 的细节见各自 `SKILL.md` 与 `references/`。
