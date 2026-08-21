@@ -2,7 +2,7 @@
   "name": "doctorhelp",
   "displayName": "DoctorHelp",
   "description": "DoctorHelp 科研助手：论文收集（paper-collect）、实验记录（experiment-log）、科研记忆管理（memory-manage）三合一 skill 插件",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": {
     "name": "super-lazy-boy"
   },
